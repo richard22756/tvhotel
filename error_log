@@ -1,0 +1,12 @@
+[27-Nov-2025 16:53:19 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/galjacsc/public_html/tvhotel/config.php:9
+Stack trace:
+#0 /home/galjacsc/public_html/tvhotel/config.php(9): mysqli->__construct()
+#1 /home/galjacsc/public_html/tvhotel/admin.php(2): include('/home/galjacsc/...')
+#2 {main}
+  thrown in /home/galjacsc/public_html/tvhotel/config.php on line 9
+[27-Nov-2025 17:00:39 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ummaplay'@'localhost' (using password: YES) in /home/galjacsc/public_html/tvhotel/config.php:9
+Stack trace:
+#0 /home/galjacsc/public_html/tvhotel/config.php(9): mysqli->__construct()
+#1 /home/galjacsc/public_html/tvhotel/admin.php(2): include('/home/galjacsc/...')
+#2 {main}
+  thrown in /home/galjacsc/public_html/tvhotel/config.php on line 9
